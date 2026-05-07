@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+data/cache/*.json
+data/cache/*.csv
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/

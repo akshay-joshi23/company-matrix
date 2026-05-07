@@ -1,0 +1,13 @@
+# The basket. Edit to change scope.
+# `target` is the company being valued. `peers` are the comparison set.
+target: LASR
+peers:
+  - PLTR
+  - KTOS
+  - AVAV
+  - RKLB
+  - MRCY
+  - AXON
+
+# Number of historical quarters to pull alongside the current snapshot.
+quarters: 6

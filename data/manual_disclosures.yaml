@@ -1,0 +1,51 @@
+# Manually researched disclosures that aren't reliably available via free APIs.
+# Each entry should be reviewed annually after 10-K filings.
+# defense_revenue_pct: % of revenue from defense / DoD / national-security customers
+# govt_revenue_pct_broad: % from any government customer (incl. state/local) — for sensitivity
+
+LASR:
+  defense_revenue_pct: 67
+  govt_revenue_pct_broad: 70
+  source: "nLight FY2025: A&D end-market $175.3M / $261.3M total"
+  last_reviewed: 2026-03-01
+  notes: "Defense rapidly increasing — Q4 spiked to ~85%."
+
+PLTR:
+  defense_revenue_pct: 54
+  govt_revenue_pct_broad: 54
+  source: "Palantir FY2025 10-K: Government segment $2.40B / $4.47B"
+  last_reviewed: 2026-02-15
+  notes: "Government share declining as commercial outpaces."
+
+KTOS:
+  defense_revenue_pct: 68
+  govt_revenue_pct_broad: 95
+  source: "Kratos FY2025 10-K: U.S. Government primary; rest is intl gov"
+  last_reviewed: 2026-02-15
+
+AVAV:
+  defense_revenue_pct: 82
+  govt_revenue_pct_broad: 95
+  source: "AeroVironment FY2025 10-K + BlueHalo deal"
+  last_reviewed: 2026-02-15
+  notes: "Pro-forma post-BlueHalo trends ~90%+."
+
+RKLB:
+  defense_revenue_pct: 65
+  govt_revenue_pct_broad: 75
+  source: "RKLB 2024 10-K narrative + SDA / NRO contracts"
+  last_reviewed: 2026-02-15
+
+MRCY:
+  defense_revenue_pct: 95
+  govt_revenue_pct_broad: 98
+  source: "Mercury Systems FY2025 10-K — pure-play A&D supplier"
+  last_reviewed: 2026-02-15
+
+AXON:
+  defense_revenue_pct: 8
+  govt_revenue_pct_broad: 88
+  classification: "law_enforcement_not_defense"
+  source: "Axon FY2024 10-K: ~68% state/local LE; federal/DoD negligible"
+  last_reviewed: 2026-02-15
+  notes: "State/local police, not federal defense. Use narrow value for defense-cycle beta."
